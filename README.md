@@ -1,1 +1,1 @@
-# -baseball-tools
+# baseball-tools
